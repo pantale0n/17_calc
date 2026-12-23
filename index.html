@@ -3,10 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="./app.js"></script>
+
     <title>Document</title>
 </head>
 <body>
-    
+    <div class="panel">Введите первое число</div>
+    <input class="one" type="text">
+    <div class="panel">Введите второе число</div>
+    <input class="two" type="text">
+    <div class="res">Здесь появится результат вычисления</div>
+    <button class="btn-sum">Sum</button>
+    <button class="btn-min">Minus</button>
+    <button class="btn-umn">Proizvedenie</button>
+    <button class="btn-delenie">Chastnoe</button>
+
+    <script>
+        const one = document.querySelector('.one');
+        const two = document.querySelector('.two');
+        let res = 0;
+
+        document.querySelector('.btn-sum').addEventListener('click', function() {
+            res = Number(one.value) + Number(two.value);
+            document.querySelector('.res').innerText = res;
+        });
+
+        document.querySelector('.btn-min').addEventListener('click', function() {
+            res = Number(one.value) - Number(two.value);
+            document.querySelector('.res').innerText = res;
+        });
+
+        document.querySelector('.btn-umn').addEventListener('click', function() {
+            res = Number(one.value) * Number(two.value);
+            document.querySelector('.res').innerText = res;
+        });
+
+        document.querySelector('.btn-delenie').addEventListener('click', function() {
+            res = Number(one.value) / Number(two.value);
+            document.querySelector('.res').innerText = res;
+        });
+    </script>
 </body>
 </html>
